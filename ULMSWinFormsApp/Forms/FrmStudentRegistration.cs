@@ -25,7 +25,7 @@ namespace ULMSWinFormsApp.Forms
                 StudentId = txtStudentId.Text,
                 FullName = txtFullName.Text,
                 Email = txtEmail.Text,
-                Age = int.Parse(txtAge.Text),
+                Age = int.TryParse(txtAge.Text, out int age) ? age : 0,
                 Programme = cmbProgramme.Text
             };
 
